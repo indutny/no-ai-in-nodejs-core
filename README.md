@@ -219,6 +219,7 @@ speed up the process.
 - Zheng Jiawen (web developer)
 - Kyle H (Software Engineer)
 - André Jaenisch (Web Developer)
+- Filip Asp
 
 [0]: https://github.com/openjs-foundation/cross-project-council/issues/1509
 [1]: https://github.com/nodejs/node/pull/61478
